@@ -61,13 +61,13 @@
   <table>
     <tr>
       <td width="250" valign="top" align="center">
-        <br> ${\textsf{\color{#adb88c}hi hello}}$ <br> <br> <br>
+        <br> ${\textsf{\color{#adb88c}info}}$ <br> <br> <br>
         lalala <br>
         blahblahblah<br>
         insert info
       </td>
       <td width="250" valign="top" align="center">
-        <br> ${\textsf{\color{#adb88c}work in progress}}$ <br><br><br>
+        <br> ${\textsf{\color{#adb88c}boundaries}}$ <br><br><br>
         i make rapping <br>
         look like a <br>
         breeze

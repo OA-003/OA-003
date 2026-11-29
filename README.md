@@ -7,18 +7,18 @@
 
    <p> </p>
 
-   ${\textsf{\color{#b13253}hi}}$
+   ${\textsf{\color{#b13253}biggest}}$
    
-   ${\textsf{\color{#a9684f}wtf}}$
+   ${\textsf{\color{#a9684f}FATTEST}}$
    
-   ${\textsf{\color{#ae9f52}ignore}}$
+   ${\textsf{\color{#ae9f52}dessa}}$
 
-   ${\textsf{\color{#8baf3c}this}}$
+   ${\textsf{\color{#8baf3c}fictkin}}$
 
-   ${\textsf{\color{#2cad7f}im}}$
+   ${\textsf{\color{#2cad7f}in all of}}$
 
-   ${\textsf{\color{#2a84a1}testing}}$
+   ${\textsf{\color{#2a84a1}gardenview}}$
 
   <p>𖦹</p>
    
-   ${\textsf{\color{#712f9c}stuff out. ok}}$
+   ${\textsf{\color{#712f9c}doubles iwc.}}$

@@ -75,12 +75,12 @@
       <td width="275" valign="top" align="center">
         <br> ${\textsf{\color{#adb88c}boundaries}}$ <br> <br>
         <img src="https://github.com/user-attachments/assets/e02c3140-47c2-4b96-8538-dfbf3546ed90" width="25" /> <br>
-        <br>
         <sub>
           ${\textsf{\color{#b13253}18―21+ IWEC}}$ <br>
           ${\textsf{\color{#a9684f}please don't ask for socials if we}}$
           ${\textsf{\color{#a9684f}haven't gotten to know eachother much yet}}$
-          ${\textsf{\color{#a9684f}unless i offer to first}}$
+          ${\textsf{\color{#a9684f}unless i offer to first}}$ <br>
+          ${\textsf{\color{#ae9f52}yumes are fine , just iwc and dont be weird}}$
         </sub>
       </td>
     </tr>

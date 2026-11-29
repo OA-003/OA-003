@@ -97,7 +97,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Castoro+Titling&weight=700&size=37&pause=1000&color=ADB88C&center=true&vCenter=true&width=535&lines=%E2%80%9C+Ugh%2C+grow+up.+%E2%80%9D" alt="Typing SVG" /></a>
 
-<P> </P>
+<hr>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a8f752bf-4fde-4a13-a3ec-64c35cd45d46" width="800" />

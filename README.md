@@ -47,6 +47,25 @@
 
 <p> </p>
 
+<div align="center">
+  <table>
+    <tr>
+      <td width="250" valign="top" align="center">
+        <b>${\textsf{\color{#adb88c}hi hello}}$</b><br><br>
+        lalala <br>
+        blahblahblah<br>
+        insert info
+      </td>
+      <td width="250" valign="top" align="center">
+        <b>${\textsf{\color{#adb88c}work in progress}}$</b><br><br>
+        i make rapping <br>
+        look like a <br>
+        breeze
+      </td>
+    </tr>
+  </table>
+</div>
+
 <!-- test
 
 

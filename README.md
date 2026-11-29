@@ -76,9 +76,12 @@
         <br> ${\textsf{\color{#adb88c}boundaries}}$ <br> <br>
         <img src="https://github.com/user-attachments/assets/e02c3140-47c2-4b96-8538-dfbf3546ed90" width="25" /> <br>
         <br>
-        i make rapping <br>
-        look like a <br>
-        breeze
+        <sub>
+          ${\textsf{\color{#b13253}18―21+ IWEC}}$ <br>
+          ${\textsf{\color{#a9684f}please don't ask for socials if we}}$
+          ${\textsf{\color{#a9684f}haven't gotten to know eachother much yet}}$
+          ${\textsf{\color{#a9684f}unless i offer to first}}$
+        </sub>
       </td>
     </tr>
   </table>
@@ -86,8 +89,8 @@
 
 <!-- test
 
-
-
+we haven't gotten
+unless i offer it first
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4d66fe95-179b-42c6-8743-06671e63d6dc" width="800" />

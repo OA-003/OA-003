@@ -48,7 +48,7 @@
 <p> </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4d66fe95-179b-42c6-8743-06671e63d6dc" width="800" />
+  <img src="https://github.com/user-attachments/assets/1269e602-6dc7-4bc2-8559-16eb8d75ab10" width="800" />
 </p>
 
 <div align="center">
@@ -75,4 +75,8 @@
 
 
 
-https://github.com/user-attachments/assets/4d66fe95-179b-42c6-8743-06671e63d6dc
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4d66fe95-179b-42c6-8743-06671e63d6dc" width="800" />
+</p>
+<img width="20" height="20" alt="heart pixel gif" src="https://github.com/user-attachments/assets/9bcbdf9e-4a23-46c0-bc05-c5feb27128c7" />
+<img width="591" height="51" alt="pixel heart gif divider" src="https://github.com/user-attachments/assets/1269e602-6dc7-4bc2-8559-16eb8d75ab10" />

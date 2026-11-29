@@ -87,6 +87,22 @@
   </table>
 </div>
 
+<p> </p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/22279364-ba8b-4044-9a81-987924df9052" width="800" />
+</p>
+
+<hr>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Castoro+Titling&weight=700&size=37&pause=1000&color=ADB88C&center=true&vCenter=true&width=535&lines=%E2%80%9C+Ugh%2C+grow+up.+%E2%80%9D" alt="Typing SVG" /></a>
+
+<P> </P>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a8f752bf-4fde-4a13-a3ec-64c35cd45d46" width="800" />
+</p>
+
 <!-- test
 
 we haven't gotten
@@ -119,3 +135,6 @@ https://github.com/user-attachments/assets/cb225c66-c878-4746-ba6b-18ff5b253b35
 
 
 <img width="20" height="20" alt="pixel heart pink gif" src="https://github.com/user-attachments/assets/e02c3140-47c2-4b96-8538-dfbf3546ed90" />
+
+
+

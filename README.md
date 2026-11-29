@@ -5,6 +5,8 @@
   
   ![](https://komarev.com/ghpvc/?username=OA-003&style=plastic&color=adb88c&label=ᨳ+LAB+REPORTS+ଓ)
 
+  <hr>
+
    <p> </p>
 
    ${\textsf{\color{#b13253}biggest}}$

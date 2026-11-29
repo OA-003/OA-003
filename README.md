@@ -61,13 +61,15 @@
   <table>
     <tr>
       <td width="250" valign="top" align="center">
-        <br> ${\textsf{\color{#adb88c}info}}$ <br> <br> <br>
+        <br> ${\textsf{\color{#adb88c}info}}$ <br> <br>
+        <img src="https://github.com/user-attachments/assets/cb225c66-c878-4746-ba6b-18ff5b253b35" width="25" /> <br>
         lalala <br>
         blahblahblah<br>
         insert info
       </td>
       <td width="250" valign="top" align="center">
-        <br> ${\textsf{\color{#adb88c}boundaries}}$ <br><br><br>
+        <br> ${\textsf{\color{#adb88c}boundaries}}$ <br> <br>
+        <img src="https://github.com/user-attachments/assets/e02c3140-47c2-4b96-8538-dfbf3546ed90" width="25" /> <br>
         i make rapping <br>
         look like a <br>
         breeze
@@ -96,3 +98,15 @@ https://github.com/user-attachments/assets/e2213bef-a455-4280-9a1f-313e9c287cf0
 
 <img width="722" height="97" alt="Untitled307_20261129133755" src="https://github.com/user-attachments/assets/fc36429e-e0ba-49f8-9a85-0d3c9f4cdf43" />
 
+
+
+<img width="500" height="13" alt="heart rate divider gif" src="https://github.com/user-attachments/assets/22279364-ba8b-4044-9a81-987924df9052" />
+<img width="20" height="20" alt="pink pill pixel gif" src="https://github.com/user-attachments/assets/cb225c66-c878-4746-ba6b-18ff5b253b35" />
+
+https://github.com/user-attachments/assets/cb225c66-c878-4746-ba6b-18ff5b253b35
+
+
+
+
+
+<img width="20" height="20" alt="pixel heart pink gif" src="https://github.com/user-attachments/assets/e02c3140-47c2-4b96-8538-dfbf3546ed90" />

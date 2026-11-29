@@ -48,7 +48,7 @@
 <p> </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e2213bef-a455-4280-9a1f-313e9c287cf0" width="800" />
+  <img src="https://github.com/user-attachments/assets/a633b965-47b6-4d72-8ec7-ba5acb9224c9" width="800" />
 </p>
 
 <div align="center">
@@ -81,4 +81,7 @@
 
 
 
-<img width="500" height="13" alt="heart rate divider gif" src="https://github.com/user-attachments/assets/e2213bef-a455-4280-9a1f-313e9c287cf0" />
+https://github.com/user-attachments/assets/e2213bef-a455-4280-9a1f-313e9c287cf0
+
+
+<img width="500" height="30" alt="syringe red divider" src="https://github.com/user-attachments/assets/a633b965-47b6-4d72-8ec7-ba5acb9224c9" />

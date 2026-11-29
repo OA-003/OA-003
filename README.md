@@ -57,7 +57,7 @@
         insert info
       </td>
       <td width="250" valign="top" align="center">
-        <b>${\textsf{\color{#adb88c}work in progress}}$</b><br><br>
+        <br> ${\textsf{\color{#adb88c}work in progress}}$ <br><br><br>
         i make rapping <br>
         look like a <br>
         breeze

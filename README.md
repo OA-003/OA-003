@@ -1,4 +1,4 @@
 <!-- Centered Header Section -->
 <div align="center">
   <br>
-  ![](https://komarev.com/ghpvc/?username=OA-003&style=plastic&color=adb88c&label=ᨳ+ʅαႦ ɾҽρσɾƚʂ+ଓ)
+  ![](https://komarev.com/ghpvc/?username=OA-003&style=plastic&color=adb88c&label=ᨳ+ʅαႦ+ɾҽρσɾƚʂ+ଓ)

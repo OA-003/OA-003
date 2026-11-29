@@ -24,3 +24,32 @@
   <p>𖦹</p>
    
    ${\textsf{\color{#712f9c}doubles iwc.}}$
+
+   <hr>
+
+   <p> </p>
+
+   <div align="center">
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="https://github.com/user-attachments/assets/b13c6e8b-3afe-477b-aee7-03dd84297719" width="150" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/7bfd2f03-44e6-44a1-a9c5-7cc0df9edca4" width="75" /></td>
+      <td align="center"><img src="https://github.com/user-attachments/assets/fb71cbfa-4fd0-4a74-82cd-e9d31003ee8e" width="150" /></td>
+    </tr>
+  </table>
+</div>
+
+</div>
+
+<hr>
+
+<p> </p>
+
+<!-- test
+
+
+
+
+

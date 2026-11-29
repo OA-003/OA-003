@@ -3,7 +3,7 @@
 
    <p> </p>
   
-  ![](https://komarev.com/ghpvc/?username=OA-003&style=plastic&color=b13253&label=LAB+REPORTS)
+  ![](https://komarev.com/ghpvc/?username=OA-003&style=plastic&color=b13253&label=LAB+REPORTS&base=1063&abbreviated=true)
 
   <hr>
 

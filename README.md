@@ -51,7 +51,7 @@
   <table>
     <tr>
       <td width="250" valign="top" align="center">
-        <b>${\textsf{\color{#adb88c}hi hello}}$</b><br><br>
+        ${\textsf{\color{#adb88c}hi hello}}$
         lalala <br>
         blahblahblah<br>
         insert info

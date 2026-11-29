@@ -60,16 +60,22 @@
 <div align="center">
   <table>
     <tr>
-      <td width="250" valign="top" align="center">
+      <td width="275" valign="top" align="center">
         <br> ${\textsf{\color{#adb88c}info}}$ <br> <br>
         <img src="https://github.com/user-attachments/assets/cb225c66-c878-4746-ba6b-18ff5b253b35" width="25" /> <br>
-        lalala <br>
-        blahblahblah<br>
-        insert info
+        <br>
+        <sub>
+          ${\textsf{\color{#b13253}dessa}}$  ゛ ̮ ̮    ${\textsf{\color{#a9684f}she}}$ ◟ ${\textsf{\color{#ae9f52}they}}$ <br>
+          𓏏𓏏  ${\textsf{\color{#8baf3c}bipolar}}$ ࿔  ${\textsf{\color{#2cad7f}demigirl}}$ 、<br>
+             ꒰ ${\textsf{\color{#2a84a1}6teen}}$ ꒱  <br>
+            ꒰ᐢ. .ᐢ꒱
+          <br> <br>
+        </sub>
       </td>
-      <td width="250" valign="top" align="center">
+      <td width="275" valign="top" align="center">
         <br> ${\textsf{\color{#adb88c}boundaries}}$ <br> <br>
         <img src="https://github.com/user-attachments/assets/e02c3140-47c2-4b96-8538-dfbf3546ed90" width="25" /> <br>
+        <br>
         i make rapping <br>
         look like a <br>
         breeze
